@@ -28,5 +28,5 @@ Permet de coller une structure dans le sens de rotation choisi (DEFAULT, ROTATE9
 Permet de voir la liste des bloc dans la selection (utilisée à des fin de debug uniquement)
 
 ## /cm load STRUCT_UUID
-Permet de charger une structure sauvegardée précédemment à partir de sont UUID
+Permet de charger une structure sauvegardée précédemment à partir de son UUID
 
