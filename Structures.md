@@ -22,7 +22,7 @@ Celle ci se verra attribuer un UUID qui servira d'identifiant unique.
 > Vous pouvez retrouver les structures sauvegardées dans le dossier "structures" du plugin
 
 ## /cm paste ROTATION
-Permet de coller une structure dans le sens de rotation choisi (DEFAULT, ROTATE90, ROTATE_MINUS_90, ROTATE180) par rapport au bloc selectionné par la position 1 (clique droit de l'outil de selection)
+Permet de coller une structure dans le sens de rotation choisi (DEFAULT, ROTATE90, ROTATE_MINUS_90, ROTATE180, REVERSE_X_DEFAULT, REVERSE_Z_DEFAULT, REVERSE_X_90, REVERSE_Z_90) par rapport au bloc selectionné par la position 1 (clique droit de l'outil de selection)
 
 ## /cm view
 Permet de voir la liste des bloc dans la selection (utilisée à des fin de debug uniquement)
